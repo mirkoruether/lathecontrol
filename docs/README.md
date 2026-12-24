@@ -19,6 +19,6 @@ Statements that are guesses are marked **(assumed)**.
 | Calipers | 3 | 4 | 4 |
 | Display | 3.5" parallel shield, ILI9486 | 3.5" SPI + touch, ILI9488 | same as v2 |
 | Spindle speed input | no | opto-isolated | opto-isolated |
-| VFD control | no | started (6N137, not finished) | sketched, not wired |
+| VFD control | no | started (6N137, not finished) | drawn, untested |
 | Firmware | complete | display test only | none |
-| State | **in use** | abandoned | schematic and board unfinished |
+| State | **in use** | abandoned | schematic unfinished, board started |

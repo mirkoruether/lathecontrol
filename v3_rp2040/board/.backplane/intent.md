@@ -6,6 +6,8 @@ A digital readout for my dad's lathe: caliper positions on a display, zero/offse
 
 # Notes
 - v1 (Arduino Mega, isolation-milled, all through-hole) is in use on the lathe and is the working reference; probably three calipers connected.
-- VFD on the lathe: XSY-AT1.
+- VFD on the lathe: XSY-AT1. The board controls speed (0-10 V on VL1) and start/stop (X4 to COM), isolated.
+- RP2040 layout is copied from moba-hausbeleuchtung; keep it as is.
+- KiCad files may use Backplane's newer format; opening them in stock KiCad 10 is not needed.
 - Spindle sensor: probably open-collector, pulls low once per turn. To be verified.
 - SMD assembly by the fab as far as possible, as with moba-hausbeleuchtung.
