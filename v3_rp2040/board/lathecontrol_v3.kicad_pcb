@@ -2100,9 +2100,9 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "DISPL_T_IRQ")
+			(net "unconnected-(J2-Pin_1-Pad1)")
 			(pinfunction "Pin_1_1")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "6f80f798-dc24-438f-a1eb-4ee2936267c8")
 		)
 		(pad "2" thru_hole circle
@@ -18099,6 +18099,181 @@
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
+		(uuid "7879787e-e134-49a4-a43b-6e53a03d88fc")
+		(transform
+			(translate 0.935 2.475)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C40"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "50cd4f14-729c-46ca-bcd2-75f9250abab5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "521e1948-de92-4ec5-828d-950cd62832fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4940924f-ff57-41d2-9be5-585c47b400bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eebae57-773a-43e6-b008-a21bbbdc4b55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9429aae7-7378-4ab0-8269-cecc4bcf4e01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d11d3acd-a4da-4517-a524-2ea89fedb073")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/38efcd1c-7875-400d-900f-8ecea230b65a")
+		(sheetname "/")
+		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "436ec8e2-332d-4088-8456-bada1eafadcc")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "421fee28-220c-4023-a6ed-81579df362fe")
+		)
+		(fp_rect
+			(start -0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "be1e0d06-7c88-4942-8d86-923c5a3015d0")
+		)
+		(fp_rect
+			(start -0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6fde563c-3306-4310-a829-57f6f56de978")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e04dd3f1-ecca-441b-89ef-039ba97b3570")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "DISPL_RST")
+			(pintype "passive")
+			(uuid "64a633f1-c177-4cc7-9935-50b207804920")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "e098b3d5-39f2-446a-99cd-9ea487cfa38e")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_0402_1005Metric"
+		(layer "F.Cu")
 		(uuid "78dacbfe-8754-4dcd-9425-79861f9a5e5c")
 		(transform
 			(translate 27.485 19.855)
@@ -18787,251 +18962,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-		(layer "F.Cu")
-		(uuid "7d04723e-7bb0-4e0f-a9c5-20757f954038")
-		(transform
-			(translate 6.385 13.915)
-			(rotate 0)
-			(scale 1 1)
-		)
-		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x02 2.54mm single row")
-		(property "Reference" "JP2"
-			(at 0 -2.38 0)
-			(layer "F.SilkS")
-			(uuid "afa89401-abc2-40a8-b089-6bac8432ee82")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "VFDConnectGND"
-			(at 0 4.92 0)
-			(layer "F.Fab")
-			(uuid "17270273-6b16-49bb-a631-f82b4d58d9e3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9e7a75b3-ee34-464e-bbf9-ee0c44512685")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1ab9f11b-7499-4a3c-a5ee-2f1566127b8c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "07ee7596-e312-4fc1-9b79-fc15dc38e73c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
-		(path "/20c77a26-e6e5-4626-84ad-3b04a348df7b")
-		(sheetname "/")
-		(sheetfile "lathecontrol_v3.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr through_hole)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.38 -1.38)
-			(end 0 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "70cd0cd9-12c2-4f38-9680-37f6d799916a")
-		)
-		(fp_line
-			(start -1.38 0)
-			(end -1.38 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "268cc1d6-48f2-43ee-a82d-0b4872663720")
-		)
-		(fp_line
-			(start -1.38 1.27)
-			(end -1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a9019ee3-d9a2-4835-8332-025aa17ab02e")
-		)
-		(fp_line
-			(start -1.38 1.27)
-			(end 1.38 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3218b962-c64f-40aa-939a-aeaeb03cad66")
-		)
-		(fp_line
-			(start -1.38 3.92)
-			(end 1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a122c57f-94a5-4329-b8c6-12d2c3ec37e6")
-		)
-		(fp_line
-			(start 1.38 1.27)
-			(end 1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a985604c-6155-4d4e-9d3d-eff14c6694cd")
-		)
-		(fp_rect
-			(start -1.77 -1.77)
-			(end 1.77 4.32)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "52e0b2a1-1cf4-4113-8f2e-8fa133e735e7")
-		)
-		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "66d4e42d-425d-4eb2-8533-24ce3cdaf9df")
-		)
-		(fp_line
-			(start -1.27 3.81)
-			(end -1.27 -0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6a78f2fc-f06b-4555-aef0-72d02cba0409")
-		)
-		(fp_line
-			(start -0.635 -1.27)
-			(end 1.27 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "d4b8e777-0bc1-49ef-96d6-dd7cf0e8ee28")
-		)
-		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 3.81)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "9767efd3-4f00-4d6a-84da-e18185f535dc")
-		)
-		(fp_line
-			(start 1.27 3.81)
-			(end -1.27 3.81)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "157d2378-d504-412b-9920-3253afb9bb42")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 1.27 90)
-			(layer "F.Fab")
-			(uuid "92cd7498-e915-434b-9396-a8e186206d39")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "COM_ISO")
-			(pinfunction "A_1")
-			(pintype "passive")
-			(uuid "bd27b8f7-5ad5-4a53-ae84-4d91a979b6a5")
-		)
-		(pad "2" thru_hole circle
-			(at 0 2.54)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND")
-			(pinfunction "B_2")
-			(pintype "passive")
-			(uuid "d4e4e318-5994-4a5b-86fa-810538336f4d")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25609,9 +25539,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO2-Pad4)")
+			(net "ROT1")
 			(pinfunction "GPIO2_4")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "f820bd6a-fd3c-44c6-b922-2a82b487134d")
 		)
 		(pad "5" smd roundrect
@@ -25619,9 +25549,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO3-Pad5)")
+			(net "/VFD_PWM")
 			(pinfunction "GPIO3_5")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "83484c67-5515-4bdd-abdd-6193003bab42")
 		)
 		(pad "6" smd roundrect
@@ -25629,7 +25559,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO4-Pad6)")
+			(net "/VFD_RUN")
 			(pinfunction "GPIO4_6")
 			(pintype "bidirectional")
 			(uuid "6dac1a8d-016f-4117-9178-e90445868eb0")
@@ -25639,7 +25569,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO5-Pad7)")
+			(net "/VFD_STAT")
 			(pinfunction "GPIO5_7")
 			(pintype "bidirectional")
 			(uuid "ae69a300-d271-4cfb-a780-a1cd883d7f5f")
@@ -25649,9 +25579,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO6-Pad8)")
+			(net "MS1_DAT")
 			(pinfunction "GPIO6_8")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "42bcb0cd-42f7-4298-9400-a2e71e4d1426")
 		)
 		(pad "9" smd roundrect
@@ -25659,9 +25589,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO7-Pad9)")
+			(net "MS1_CLK")
 			(pinfunction "GPIO7_9")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "eb28185a-d6a5-47db-b80b-f80bea295174")
 		)
 		(pad "10" smd roundrect
@@ -25679,9 +25609,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO8-Pad11)")
+			(net "MS2_DAT")
 			(pinfunction "GPIO8_11")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "a5984e33-30da-4f39-8bbe-d3016d065d7f")
 		)
 		(pad "12" smd roundrect
@@ -25689,7 +25619,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO9-Pad12)")
+			(net "MS2_CLK")
 			(pinfunction "GPIO9_12")
 			(pintype "bidirectional")
 			(uuid "f1d9306c-6f83-403c-bde8-16de2126c944")
@@ -25699,7 +25629,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO10-Pad13)")
+			(net "MS3_DAT")
 			(pinfunction "GPIO10_13")
 			(pintype "bidirectional")
 			(uuid "3553b4c1-6965-4356-80d4-a56610a6074e")
@@ -25709,7 +25639,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/LED")
+			(net "MS3_CLK")
 			(pinfunction "GPIO11_14")
 			(pintype "bidirectional")
 			(uuid "450579f1-1124-42a0-bf8f-e75c45ba8023")
@@ -25719,7 +25649,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO12-Pad15)")
+			(net "MS4_DAT")
 			(pinfunction "GPIO12_15")
 			(pintype "bidirectional")
 			(uuid "d11bd4f2-e98e-4903-9ff9-8a613a4f732b")
@@ -25729,9 +25659,9 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO13-Pad16)")
+			(net "MS4_CLK")
 			(pinfunction "GPIO13_16")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "fa0f9dd2-7cbc-4560-bd5c-238accdd211a")
 		)
 		(pad "17" smd roundrect
@@ -25739,9 +25669,9 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO14-Pad17)")
+			(net "DISPL_CS")
 			(pinfunction "GPIO14_17")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "61330fe3-df47-4f32-9ed5-dd9dc1c3417f")
 		)
 		(pad "18" smd roundrect
@@ -25749,9 +25679,9 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO15-Pad18)")
+			(net "DISPL_DC")
 			(pinfunction "GPIO15_18")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "590e117a-af33-4931-8960-e78fc039f108")
 		)
 		(pad "19" smd roundrect
@@ -25839,9 +25769,9 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO16-Pad27)")
+			(net "DISPL_LED")
 			(pinfunction "GPIO16_27")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "37b55d4e-257f-46ef-ba75-53dddc2ad71d")
 		)
 		(pad "28" smd roundrect
@@ -25849,7 +25779,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO17-Pad28)")
+			(net "DISPL_T_CS")
 			(pinfunction "GPIO17_28")
 			(pintype "bidirectional")
 			(uuid "10210c54-283f-4d7f-94e4-588589e65dac")
@@ -25859,7 +25789,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO18-Pad29)")
+			(net "DISPL_SCK")
 			(pinfunction "GPIO18_29")
 			(pintype "bidirectional")
 			(uuid "dc2462e1-dd38-4720-867f-2538836c30ec")
@@ -25869,9 +25799,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO19-Pad30)")
+			(net "DISPL_MOSI")
 			(pinfunction "GPIO19_30")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "f874aec7-8752-47c6-8291-b95e311ac2e8")
 		)
 		(pad "31" smd roundrect
@@ -25879,7 +25809,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VFD_PWM")
+			(net "DISPL_MISO")
 			(pinfunction "GPIO20_31")
 			(pintype "bidirectional")
 			(uuid "c5c9a98c-b541-4ce8-bdd0-fbc8a0e4a01d")
@@ -25889,7 +25819,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VFD_RUN")
+			(net "ENC_1")
 			(pinfunction "GPIO21_32")
 			(pintype "bidirectional")
 			(uuid "f8d87682-19bb-4324-9432-ca15590083ff")
@@ -25909,7 +25839,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VFD_STAT")
+			(net "ENC_2")
 			(pinfunction "GPIO22_34")
 			(pintype "bidirectional")
 			(uuid "30eb6677-003f-461d-84ac-f84109938889")
@@ -25919,9 +25849,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO23-Pad35)")
+			(net "ENC_BTN")
 			(pinfunction "GPIO23_35")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "dccd4f32-86a4-4d56-8da6-ac47e455066b")
 		)
 		(pad "36" smd roundrect
@@ -25949,9 +25879,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO26_ADC0-Pad38)")
+			(net "BTN4")
 			(pinfunction "GPIO26_ADC0_38")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "6d57b73e-c313-4a54-a5c6-83572eac6222")
 		)
 		(pad "39" smd roundrect
@@ -25959,9 +25889,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO27_ADC1-Pad39)")
+			(net "BTN3")
 			(pinfunction "GPIO27_ADC1_39")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "4632ce0e-0c34-418c-a78f-4a917ed6cb7f")
 		)
 		(pad "40" smd roundrect
@@ -25969,9 +25899,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO28_ADC2-Pad40)")
+			(net "BTN2")
 			(pinfunction "GPIO28_ADC2_40")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "3b55780b-b1ac-406e-89a0-49625093e888")
 		)
 		(pad "41" smd roundrect
@@ -25979,9 +25909,9 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-GPIO29_ADC3-Pad41)")
+			(net "BTN1")
 			(pinfunction "GPIO29_ADC3_41")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "b36b1457-ef33-4c8c-941a-62689f193776")
 		)
 		(pad "42" smd roundrect
@@ -27861,6 +27791,181 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "c48b0cbf-17dc-4018-bc7b-8927f952cfa2")
+		(transform
+			(translate 0.955 0.495)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R61"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "dcd4f5bc-3ee2-43d0-ac3d-f20dd468eae7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "8abfc3d3-65fb-4ada-bf89-054cb014a38b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1703b119-aafa-42dc-96e0-db3aeff530e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa1fe1a0-11f5-4bed-8570-8e58e95bfaff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d811c386-335b-40a5-a361-490c510bed32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4d0c1ee-94c8-4ab1-9d3e-6dc5a940b890")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/e5856b07-7abd-4080-a34d-c1de655470ad")
+		(sheetname "/")
+		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7bccdbbe-44ae-4f60-9eca-8bdef90ac21c")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8892835e-d353-492d-a2a5-e2de05367e75")
+		)
+		(fp_rect
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "834d0c08-b5c0-40c4-b1dd-d0f8276d273c")
+		)
+		(fp_rect
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5cc8c841-1821-4b97-91f9-59988aeb3e21")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "97bde091-174e-4665-9162-cb72963bd005")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "+3V3")
+			(pintype "passive")
+			(uuid "2d8939b4-9410-4606-8b11-3b79d0824f8e")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "DISPL_RST")
+			(pintype "passive")
+			(uuid "73942c00-1d82-4dc7-9157-4b6872ecbc73")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c8a97c9e-414d-46e3-822a-294549973690")
@@ -29344,251 +29449,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-		(layer "F.Cu")
-		(uuid "cc0373f4-3031-4713-96c9-06af87da1038")
-		(transform
-			(translate 1.795 13.915)
-			(rotate 0)
-			(scale 1 1)
-		)
-		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x02 2.54mm single row")
-		(property "Reference" "JP1"
-			(at 0 -2.38 0)
-			(layer "F.SilkS")
-			(uuid "37526564-6da4-4edd-8f86-8b76d5240fc8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "VFDConnect5V"
-			(at 0 4.92 0)
-			(layer "F.Fab")
-			(uuid "bd83b3d8-e9bd-4140-b91a-a0931db1a14a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9d2712a6-3b73-4180-af06-52a2f811ad1a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7b1b2e0f-6db7-4ef2-ae04-22b338f84dbb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "97c38eb2-d466-425c-9173-a03d14e03bf9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
-		(path "/6015ceda-a019-46d4-95f0-3164d35460ba")
-		(sheetname "/")
-		(sheetfile "lathecontrol_v3.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr through_hole)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.38 -1.38)
-			(end 0 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "dcc7a088-7017-4229-a71f-1bdca7120cce")
-		)
-		(fp_line
-			(start -1.38 0)
-			(end -1.38 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0e8b34a3-5c6d-4548-a3d5-32cca51bb27a")
-		)
-		(fp_line
-			(start -1.38 1.27)
-			(end -1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b9f812c5-8bff-419f-bce0-fc2cfd8b6d25")
-		)
-		(fp_line
-			(start -1.38 1.27)
-			(end 1.38 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1c0199e8-7861-4952-a59a-53a5d05b4c47")
-		)
-		(fp_line
-			(start -1.38 3.92)
-			(end 1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "303b18f3-9974-40f8-bcf4-bd1114451d23")
-		)
-		(fp_line
-			(start 1.38 1.27)
-			(end 1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a8286251-5c72-495c-bc7b-5057707f4097")
-		)
-		(fp_rect
-			(start -1.77 -1.77)
-			(end 1.77 4.32)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "5cc94c01-4d6f-4d84-bf4d-17a801c5758e")
-		)
-		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "03adfb43-864c-4538-963d-4a0384a9b5b3")
-		)
-		(fp_line
-			(start -1.27 3.81)
-			(end -1.27 -0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0daf2b9a-d88e-40dc-9ba8-f51f8d0ddc83")
-		)
-		(fp_line
-			(start -0.635 -1.27)
-			(end 1.27 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "03e1260f-b538-4d90-b01e-a1dfcb3c8577")
-		)
-		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 3.81)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "1837f2d9-e425-4b6e-98bc-f3edc740e1f8")
-		)
-		(fp_line
-			(start 1.27 3.81)
-			(end -1.27 3.81)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7afbc31d-de5d-4d74-8bc1-c1397f622d9f")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 1.27 90)
-			(layer "F.Fab")
-			(uuid "b352f411-fdc3-4dca-9504-3b8613ab6937")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "+5V")
-			(pinfunction "A_1")
-			(pintype "passive")
-			(uuid "e25d40d3-d04b-4209-b9ae-633fc93cd737")
-		)
-		(pad "2" thru_hole circle
-			(at 0 2.54)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "+5V_ISO")
-			(pinfunction "B_2")
-			(pintype "passive")
-			(uuid "6f58d7cf-925d-4ace-89f2-f8375c8ba53e")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
