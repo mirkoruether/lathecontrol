@@ -98,7 +98,7 @@
 		(descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x05 2.54mm single row")
 		(property "Reference" "J3"
-			(at 4.385 -2.27 90)
+			(at -2.8 5.1 90)
 			(layer "F.SilkS")
 			(uuid "8edbdf2a-4e18-4e77-bf80-147ed5435a9f")
 			(effects
@@ -3843,7 +3843,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J1"
-			(at 4.385 -2.27 90)
+			(at -2.8 2.5 90)
 			(layer "F.SilkS")
 			(uuid "f5b7f09e-1036-4c3b-9c8a-212be43c24fa")
 			(effects
@@ -9078,7 +9078,7 @@
 		(descr "4-lead surface-mounted (SMD) DIP package, row spacing 9.53mm (375 mils)")
 		(tags "SMD DIP DIL PDIP SMDIP 2.54mm 9.53mm 375mil")
 		(property "Reference" "U4"
-			(at 0 -3.6 180)
+			(at -7.2 -0.45 180)
 			(layer "F.SilkS")
 			(uuid "7d57a9b6-f7d4-43a9-83ed-d0afc73515bf")
 			(effects
@@ -24321,7 +24321,7 @@
 		(descr "4-lead surface-mounted (SMD) DIP package, row spacing 9.53mm (375 mils)")
 		(tags "SMD DIP DIL PDIP SMDIP 2.54mm 9.53mm 375mil")
 		(property "Reference" "U6"
-			(at 0 -3.6 0)
+			(at 7.2 0.5 0)
 			(layer "F.SilkS")
 			(uuid "30383c40-d389-40ef-a73a-7d4cae1b5107")
 			(effects
@@ -34144,7 +34144,7 @@
 		(descr "4-lead surface-mounted (SMD) DIP package, row spacing 9.53mm (375 mils)")
 		(tags "SMD DIP DIL PDIP SMDIP 2.54mm 9.53mm 375mil")
 		(property "Reference" "U1"
-			(at 0 -3.6 180)
+			(at -7.1 0.5 180)
 			(layer "F.SilkS")
 			(uuid "913255a1-f54d-410a-9833-56549effc09c")
 			(effects
