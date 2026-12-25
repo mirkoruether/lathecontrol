@@ -6,6 +6,6 @@
 )
 
 (rule "usb_row_courtyard"
-	(condition "A.memberOfFootprint('J9') && B.memberOfFootprint('J10') || A.memberOfFootprint('J10') && B.memberOfFootprint('J11') || A.memberOfFootprint('J11') && B.memberOfFootprint('J12')")
+	(condition "A.Library_Link == '*USB_A_Molex_67643_Horizontal' && B.Library_Link == '*USB_A_Molex_67643_Horizontal'")
 	(constraint courtyard_clearance (min -1mm))
 )
