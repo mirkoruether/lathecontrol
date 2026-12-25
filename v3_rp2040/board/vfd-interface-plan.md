@@ -57,11 +57,11 @@ galvanically isolated, using cheap JLCPCB basic parts only.
 ```
  MCU side                      |  barrier  |            VFD side (COM_ISO)
 
- 3V3 ──────────────────────────────────── A |         | C ── node N1 ── R3 22k ── n1
-                                    OC1     |         |                    |
- GP3  ── R1 330R ──────────────────────── K |         | E ── COM_ISO      C1 220n → COM
-                                            |         |
-                     +10 V ref (VFD) ── R2 4k7 ── N1
+ GP3  ── R1 330R ──────────────────────── A |         | C ── +10 V ref (VFD)
+                                    OC1     |         |
+ GND ──────────────────────────────────── K |         | E ── node N1 ── R3 22k ── n1
+                                            |         |        |                  |
+                                            |         |      R2 4k7 → COM        C1 220n → COM
                                                                   n1 ── R4 22k ── n2
                                                                          |
                                                                        C2 220n → COM
@@ -74,13 +74,11 @@ galvanically isolated, using cheap JLCPCB basic parts only.
   setpoint settles in ~50 ms — far faster than the spindle accelerates.
 - The filter resistors carry no DC into the op-amp input, so the average
   passes through undivided.
-- **LED polarity inverts the logic.** Anode to 3V3, cathode through R1 to
-  GP3: the pin pulls low to light the LED, which pulls the collector node
-  down. 100 % duty = 0 V setpoint. Invert in firmware, or move the LED to the
-  GPIO side.
-- The opto's V_CE(sat) leaves ~0.2 V of floor instead of 0 V, i.e. a small
-  residual frequency at "zero". One more reason the run command, not the
-  setpoint, is what stops the spindle.
+- **Not inverted, and 0 V when the MCU is dead.** The pin drives the LED
+  directly and the opto pulls N1 up to the 10 V reference; R2 pulls it down.
+  0 % duty = 0 V. During reset the RP2040's pull-down keeps the LED dark. (The
+  first version had both sides the other way round and went to 10 V.)
+- The opto's V_CE(sat) costs ~0.2 V at the top: 100 % duty gives about 9.8 V.
 - PC817-class switching edges are a few µs, so expect a fraction of a percent
   of duty-cycle distortion at 1 kHz. Calibrate it out or let the encoder loop
   absorb it.
