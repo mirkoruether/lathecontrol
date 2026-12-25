@@ -3,6 +3,7 @@ A digital readout for my dad's lathe: caliper positions on a display, zero/offse
 
 # Parts
 - Main board: `lathecontrol_v3.kicad_pro`, 4-layer board, schematic unfinished, to be ordered later
+- Display: 4.0" 480x320 SPI module with touch (ILI9488, XPT2046), 14-pin header, AliExpress 1005003033828159. Board outline and holes follow it.
 
 # Notes
 - v1 (Arduino Mega, isolation-milled, all through-hole) is in use on the lathe and is the working reference; probably three calipers connected.
