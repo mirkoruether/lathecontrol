@@ -6,7 +6,7 @@ galvanically isolated, using cheap JLCPCB basic parts only.
 
 > The reference designators and part values below are those of this plan, not of
 > the schematic. GPIO numbers are current; the SVG sketches still show the old
-> ones (GP20/21/22 are now GP3/4/5). Terminals and parameters of the VFD:
+> ones (GP20/21/22 are now GP2/0/1). Terminals and parameters of the VFD:
 > [vfd-xsy-at1.md](../../docs/vfd-xsy-at1.md).
 
 ## 1. Design decisions
@@ -57,7 +57,7 @@ galvanically isolated, using cheap JLCPCB basic parts only.
 ```
  MCU side                      |  barrier  |            VFD side (COM_ISO)
 
- GP3  ── R1 330R ──────────────────────── A |         | C ── +10 V ref (VFD)
+ GP2  ── R1 330R ──────────────────────── A |         | C ── +10 V ref (VFD)
                                     OC1     |         |
  GND ──────────────────────────────────── K |         | E ── node N1 ── R3 22k ── n1
                                             |         |        |                  |
@@ -91,7 +91,7 @@ galvanically isolated, using cheap JLCPCB basic parts only.
 
  3V3 ──────────────────────────────────── A |         | C ── node P ── C4 47n ── node M
                                     OC2     |         |        |
- GP4  ── R6 330R ──────────────────────── K |         |      R7 1k → +5V_ISO
+ GP0  ── R6 330R ──────────────────────── K |         |      R7 1k → +5V_ISO
  (square wave ~1 kHz,                       |         |
   only while healthy)                       | E ── COM_ISO
 
@@ -155,7 +155,7 @@ footprints unpopulated if reverse is not needed.
 
 ```
  +5V_ISO ── R10 1k ── A |  OC4  | C ── node ── R9 10k → 3V3
-                                |            └── GP5
+                                |            └── GP1
  SP1 (open collector) ──────── K |         | E ── GND
 ```
 

@@ -9,7 +9,7 @@ A digital readout for my dad's lathe: caliper positions on a display, zero/offse
 # Notes
 - Do not route before the user confirms the new layout.
 - Customer: everything that leaves the case in use (USB-C power, VFD, calipers, rotary input) is on the left or bottom edge, screw terminals turned to the left; the programming USB may be elsewhere (top edge). Keep the board narrow: RP2040 and flat parts stay under the display; no pin headers under the display except its own J2; clearance between the USB-A sockets; rotary input J7 is a screw terminal.
-- VFD side (COM) is at mains potential: 6.5 mm to all other copper, new nets there go into net class VFD_ISO. Corner under J6 rests on a plastic post.
+- VFD side (COM) is at mains potential: 6.5 mm to all other copper, new nets there go into net class VFD_ISO. It sits in the top left corner, under the display: check the gap, insulating sheet.
 - v1 (Arduino Mega, isolation-milled, all through-hole) is in use on the lathe and is the working reference; probably three calipers connected.
 - VFD on the lathe: XSY-AT1. The board controls speed (0-10 V on VL1) and start/stop (X4 to COM), isolated.
 - RP2040 layout is copied from moba-hausbeleuchtung; keep it as is.
