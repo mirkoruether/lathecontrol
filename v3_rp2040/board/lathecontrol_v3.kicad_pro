@@ -777,6 +777,10 @@
       },
       {
         "netclass": "VFD_ISO",
+        "pattern": "Net-(R3-Pad2)"
+      },
+      {
+        "netclass": "VFD_ISO",
         "pattern": "COM_ISO"
       },
       {
@@ -829,7 +833,7 @@
       },
       {
         "netclass": "VFD_ISO",
-        "pattern": "Net-(R3-Pad2)"
+        "pattern": "Net-(R3-Pad1)"
       },
       {
         "netclass": "VFD_ISO",
