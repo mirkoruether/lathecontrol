@@ -20248,7 +20248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
+		(property "Footprint" "MountingHole:MountingHole_3mm"
 			(at 228.6 27.94 0)
 			(hide yes)
 			(show_name no)
