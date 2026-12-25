@@ -48,7 +48,7 @@ and routing around the RP2040 are copied from it.
   is the same MMBT3904 as Q2 (C20526), or goes away with fix 1.
 - The through-hole headers and the four USB-A sockets are cheapest to solder by
   hand. J1-J3 and J7 have no stock numbers yet. The USB-A sockets are C456018, an
-  extended part at the fab.
+  extended part at the fab (approved).
 
 ## VFD: speed and start/stop
 
@@ -75,6 +75,9 @@ the terminals give 15 or 24 V and 5 or 10 V, and COM against protective earth.
 - This is not a safety function. Emergency stop must work without this board.
 
 ## Next steps
+
+**On hold (2026-12-25):** routing starts only after the customer's feedback on
+board layout and connectors. Connector types and positions may still change.
 
 1. Test speed and start/stop on the real VFD (see above). Verify the spindle
    sensor type and its supply.
