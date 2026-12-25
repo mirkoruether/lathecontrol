@@ -14747,6 +14747,18 @@
 		(uuid "cc60b616-c607-4faf-ba3c-6ff8b5cf9409")
 	)
 	(rectangle
+		(start 210.82 118.11)
+		(end 281.94 156.21)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d02be988-d8de-4d4b-99ee-e7085f47a44c")
+	)
+	(rectangle
 		(start 332.74 158.75)
 		(end 394.97 203.2)
 		(stroke
@@ -15228,6 +15240,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b66295c4-2a61-4e11-80fa-6e3327ae1ab6")
+	)
+	(junction
+		(at 294.64 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc59a5cf-8029-4928-8f99-3453b57385a6")
 	)
 	(junction
 		(at 176.53 143.51)

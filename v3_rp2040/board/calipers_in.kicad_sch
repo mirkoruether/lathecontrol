@@ -2600,6 +2600,18 @@
 		)
 	)
 	(rectangle
+		(start 209.55 48.26)
+		(end 233.68 90.17)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0269236b-968b-4dbf-8a99-fafc605900b0")
+	)
+	(rectangle
 		(start 54.61 48.26)
 		(end 129.54 134.62)
 		(stroke
