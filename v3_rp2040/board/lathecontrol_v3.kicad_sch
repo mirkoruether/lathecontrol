@@ -15553,7 +15553,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 81.28) (xy 271.78 81.28)
+			(xy 276.86 83.82) (xy 274.32 83.82)
 		)
 		(stroke
 			(width 0)
@@ -16003,7 +16003,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 81.28) (xy 271.78 83.82)
+			(xy 274.32 83.82) (xy 274.32 86.36)
 		)
 		(stroke
 			(width 0)
@@ -16483,7 +16483,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 76.2) (xy 292.1 76.2)
+			(xy 292.1 78.74) (xy 294.64 78.74)
 		)
 		(stroke
 			(width 0)
@@ -16503,7 +16503,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 76.2) (xy 274.32 76.2)
+			(xy 270.51 78.74) (xy 276.86 78.74)
 		)
 		(stroke
 			(width 0)
@@ -16903,7 +16903,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 76.2) (xy 292.1 69.85)
+			(xy 294.64 78.74) (xy 294.64 72.39)
 		)
 		(stroke
 			(width 0)
@@ -25946,7 +25946,7 @@
 	(symbol
 		(lib_name "GND_27")
 		(lib_id "power:GND")
-		(at 271.78 83.82 0)
+		(at 274.32 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25955,8 +25955,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5463ef03-874a-441e-b4d9-017a25c85d55")
-		(property "Reference" ""
-			(at 271.78 90.17 0)
+		(property "Reference" "#PWR0142"
+			(at 274.32 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25967,7 +25967,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 271.78 87.63 0)
+			(at 274.32 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25977,7 +25977,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 83.82 0)
+			(at 274.32 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25988,7 +25988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 83.82 0)
+			(at 274.32 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25999,7 +25999,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 271.78 83.82 0)
+			(at 274.32 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26015,7 +26015,7 @@
 		(instances
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12"
-					(reference "")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -27485,7 +27485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ae52dcb-f137-4506-9002-5581b973c9b1")
-		(property "Reference" ""
+		(property "Reference" "#PWR0143"
 			(at 228.6 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -27545,7 +27545,7 @@
 		(instances
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12"
-					(reference "")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -28720,6 +28720,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 135.89 0)
@@ -28743,11 +28748,16 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 238.76 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "641743d2-994a-4ba1-97bc-844df9d2d14e")
@@ -32145,7 +32155,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:Earth")
 		(lib_id "power:Earth")
 		(at 220.98 134.62 0)
 		(unit 1)
@@ -32156,7 +32165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb287df6-df8a-42d2-a4ec-636724a86398")
-		(property "Reference" ""
+		(property "Reference" "#PWR0144"
 			(at 220.98 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -32216,7 +32225,7 @@
 		(instances
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12"
-					(reference "")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -34362,6 +34371,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 228.6 135.89 0)
@@ -34390,6 +34404,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f5798514-efc1-4568-9983-3bba80c79b11")

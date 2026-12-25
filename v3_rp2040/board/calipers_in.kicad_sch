@@ -4777,6 +4777,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 226.06 66.04 0)
@@ -4805,6 +4810,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e489e8bf-7405-46e0-a39b-6b5580383d56")
@@ -4816,6 +4826,18 @@
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265c89"
 					(reference "R63")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265f6d"
+					(reference "R65")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265fc9"
+					(reference "R67")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-00006026601c"
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -5259,7 +5281,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 215.9 62.23 0)
 		(unit 1)
@@ -5270,7 +5291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f1a3c00-fe2b-4407-a917-028d49c07414")
-		(property "Reference" ""
+		(property "Reference" "#PWR0145"
 			(at 215.9 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5330,7 +5351,19 @@
 		(instances
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265c89"
-					(reference "")
+					(reference "#PWR0145")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265f6d"
+					(reference "#PWR0147")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265fc9"
+					(reference "#PWR0149")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-00006026601c"
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -5721,7 +5754,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 226.06 62.23 0)
 		(unit 1)
@@ -5732,7 +5764,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "905d92f8-dfdd-42be-a066-2b03573cf6a8")
-		(property "Reference" ""
+		(property "Reference" "#PWR0146"
 			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5792,7 +5824,19 @@
 		(instances
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265c89"
-					(reference "")
+					(reference "#PWR0146")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265f6d"
+					(reference "#PWR0148")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265fc9"
+					(reference "#PWR0150")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-00006026601c"
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -6013,6 +6057,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 215.9 66.04 0)
@@ -6041,6 +6090,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8a4e105d-31ea-4594-9eff-046bcaa9e447")
@@ -6052,6 +6106,18 @@
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265c89"
 					(reference "R62")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265f6d"
+					(reference "R64")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265fc9"
+					(reference "R66")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-00006026601c"
+					(reference "R68")
 					(unit 1)
 				)
 			)
