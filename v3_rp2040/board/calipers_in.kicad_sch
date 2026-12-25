@@ -4303,7 +4303,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_A_Connfly_DS1095"
+		(property "Footprint" "Connector_USB:USB_A_Molex_67643_Horizontal"
 			(at 71.12 92.71 0)
 			(hide yes)
 			(show_name no)
