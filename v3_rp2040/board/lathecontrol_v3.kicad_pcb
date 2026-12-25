@@ -36726,6 +36726,36 @@
 		(uuid "d582a796-968d-45e2-b522-4a0ee5f0d038")
 	)
 	(gr_line
+		(start 124.4 107.9)
+		(end 155.5 107.9)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e6b12674-0afb-4581-a074-a4ebbf54c7dc")
+	)
+	(gr_line
+		(start 155.5 107.9)
+		(end 155.5 110.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9eb9d306-c304-449a-8ee5-6efb079d9324")
+	)
+	(gr_line
+		(start 155.5 128.4)
+		(end 155.5 151.2)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4aa1f1c-42f9-46c2-8e22-72e5166a102f")
+	)
+	(gr_line
 		(start 232 67.5)
 		(end 232 129.24)
 		(stroke
@@ -36787,6 +36817,42 @@
 		(layer "Edge.Cuts")
 		(uuid "60f6cea9-9dbc-447c-bfd0-44f3c491b67b")
 	)
+	(gr_rect
+		(start 154.9 111.2)
+		(end 156.1 115.6)
+		(radius 0.59)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "db4fcf91-c797-46d4-b2c1-c0b92dc4d9b6")
+	)
+	(gr_rect
+		(start 154.9 117.1)
+		(end 156.1 121.5)
+		(radius 0.59)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "a7d18dc8-7e83-4536-8b0d-d41fb3ea7198")
+	)
+	(gr_rect
+		(start 154.9 123)
+		(end 156.1 127.4)
+		(radius 0.59)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "4718e854-e57d-4976-8d05-e5f6ad1bdafe")
+	)
 	(gr_arc
 		(start 229 67.5)
 		(mid 231.474874 68.525126)
@@ -36828,6 +36894,16 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "696b008d-2801-4b90-a4c7-8efe5031fdc8")
+	)
+	(gr_text "MAINS POTENTIAL - VFD"
+		(at 134.5 109.6 0)
+		(layer "F.SilkS")
+		(uuid "844fece7-15f6-4f9e-b025-20641f12aa33")
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+		)
 	)
 	(segment
 		(start 155.6268 97.2624)
