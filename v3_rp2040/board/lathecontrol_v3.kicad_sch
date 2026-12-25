@@ -14162,17 +14162,6 @@
 		)
 		(uuid "31dce1c9-7817-476f-928d-799281968944")
 	)
-	(text "R61 not fitted: display SDO\nwould block touch MISO"
-		(exclude_from_sim no)
-		(at 212.09 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4f9f3ac9-c921-4c33-9fed-af35e4063813")
-	)
 	(text "Rotary Input"
 		(exclude_from_sim no)
 		(at 189.484 162.052 0)
@@ -14326,6 +14315,17 @@
 			(justify left bottom)
 		)
 		(uuid "dc04c39b-5458-42e5-97dc-ff53625e1f08")
+	)
+	(text "R61 not fitted: display SDO\nwould block touch MISO"
+		(exclude_from_sim no)
+		(at 213.36 104.14 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "e794e814-e60f-46b2-9de1-85e504de0927")
 	)
 	(text "VFD Connector"
 		(exclude_from_sim no)
