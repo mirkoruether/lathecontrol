@@ -714,6 +714,17 @@
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "VFD_ISO",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.35
       }
     ],
     "meta": {
@@ -763,6 +774,78 @@
       {
         "netclass": "USB",
         "pattern": "USB_D-"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "COM_ISO"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "V15_ISO"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "+5V_ISO"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "/VFD_10V_REF"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "/VFD_24V"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "/VFD_SP1"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "/VFD_VL1"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "/VFD_X4"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(C12-Pad1)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(C16-Pad1)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(C16-Pad2)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(D1-A)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(D5-A)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(R3-Pad2)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(R18-Pad1)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(U2A-+)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(U2A--)"
+      },
+      {
+        "netclass": "VFD_ISO",
+        "pattern": "Net-(U2B--)"
       }
     ]
   },
