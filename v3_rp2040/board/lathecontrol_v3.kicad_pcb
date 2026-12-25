@@ -157,6 +157,12 @@
 		(path "/00000000-0000-0000-0000-0000603e87cc")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -298,6 +304,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "a5c5ca2c-2a98-4185-b7bb-f1a0806fc702")
 		)
 		(pad "2" thru_hole circle
@@ -307,6 +315,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "94bccfd7-9bb2-48f7-ac6a-b58ccdf80bb9")
 		)
 		(pad "3" thru_hole circle
@@ -316,6 +326,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "ENC_BTN")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "e1da5be7-13cc-43da-bffd-b55be30b6c31")
 		)
 		(pad "4" thru_hole circle
@@ -325,6 +337,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "ENC_2")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "8e6e183f-53eb-4f0a-80b6-4e89fe45acd1")
 		)
 		(pad "5" thru_hole circle
@@ -334,6 +348,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "ENC_1")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "6cf5ef7c-38ba-4ed4-825d-2bb79defb2ec")
 		)
 		(embedded_fonts no)
@@ -419,6 +435,12 @@
 		(path "/00000000-0000-0000-0000-0000603516a9")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -819,7 +841,13 @@
 		(path "/00000000-0000-0000-0000-0000607457e0")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -933,7 +961,13 @@
 		(path "/00000000-0000-0000-0000-000060758670")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -1049,6 +1083,12 @@
 		(path "/00000000-0000-0000-0000-000060758c90")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1178,6 +1218,20 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/00000000-0000-0000-0000-00006026163b")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1569,6 +1623,20 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/00000000-0000-0000-0000-00006026163b")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1960,6 +2028,20 @@
 		(path "/00000000-0000-0000-0000-000060265c89/00000000-0000-0000-0000-00006026163b")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2351,6 +2433,20 @@
 		(path "/00000000-0000-0000-0000-00006026601c/00000000-0000-0000-0000-00006026163b")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2729,6 +2825,12 @@
 		(path "/00000000-0000-0000-0000-0000607ac43a")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2845,7 +2947,13 @@
 		(path "/00000000-0000-0000-0000-0000607ac779")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2961,6 +3069,12 @@
 		(path "/00000000-0000-0000-0000-0000607589eb")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3091,6 +3205,12 @@
 		(path "/00000000-0000-0000-0000-0000605079b6")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3261,6 +3381,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/b2f483bd-a60f-4419-8f01-2cb5b7ab05ba")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3431,6 +3557,12 @@
 		(path "/3dc94e44-d8e7-4e7a-be29-07682b9498f9")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3600,6 +3732,12 @@
 		(path "/409a2eb9-a08c-486f-a217-08ffd7bd8cc7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3860,6 +3998,12 @@
 		(path "/59168df9-f2da-4bf8-b73c-853b0504a575")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4001,6 +4145,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "caf6527d-beed-43f0-a3a3-3ab0862d11fd")
 		)
 		(pad "2" thru_hole circle
@@ -4010,6 +4156,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "BTN1")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "91dc1a42-5943-44d8-9583-ca529557d62c")
 		)
 		(pad "3" thru_hole circle
@@ -4019,6 +4167,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "BTN2")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "902c1177-0f3d-4592-b2bb-16acf0a50250")
 		)
 		(embedded_fonts no)
@@ -4118,6 +4268,12 @@
 		(path "/c736adc8-c2a4-4e3e-9588-108cdfe57edc")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4288,6 +4444,12 @@
 		(path "/fe0a99c7-6bcb-4b1b-9f67-523c1a5d1b0f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4458,6 +4620,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/b2f483bd-a60f-4419-8f01-2cb5b7ab05ba")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4627,6 +4795,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/3c37464a-9b6a-414f-84d6-e896aa47fab8")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "1" "5" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4992,6 +5166,12 @@
 		(path "/809f27cf-552c-4c27-a48e-87efbe19bff2")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5302,6 +5482,12 @@
 		(path "/38c02ce3-0332-4fb5-982b-6acb3fd1dca1")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5454,6 +5640,12 @@
 		(path "/6200472b-89b1-4dd6-9cd0-1ed59d8bd7c0")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5583,6 +5775,12 @@
 		(path "/96726acb-3f32-4798-bab6-045de702a0ab")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5858,6 +6056,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/773d0cd4-21e4-4406-b2b2-cf401595b944")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6028,6 +6232,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/23b0e016-5e7f-48af-b703-596c76e32000")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6198,6 +6408,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/773d0cd4-21e4-4406-b2b2-cf401595b944")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6367,6 +6583,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/3c37464a-9b6a-414f-84d6-e896aa47fab8")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "1" "5" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6741,6 +6963,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/412e710b-159d-4522-95ef-433c77a7badc")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6911,6 +7139,12 @@
 		(path "/ff3f16e3-aafc-47ac-8328-33d093994b20")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7081,6 +7315,12 @@
 		(path "/f7794c5e-78bd-419c-94e4-957aef09b644")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7251,6 +7491,12 @@
 		(path "/f25f0210-fc5a-4bd1-a050-4cad63137e58")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7421,6 +7667,12 @@
 		(path "/c2a3c04e-9bd8-40a8-8325-4978732f45c4")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7590,6 +7842,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/3c37464a-9b6a-414f-84d6-e896aa47fab8")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "1" "5" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7955,6 +8213,12 @@
 		(path "/5231a190-6bf5-41f8-816e-e133af0a9bce")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8255,6 +8519,12 @@
 		(path "/43dcc710-da0b-490b-80e7-846826d66be7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8425,6 +8695,12 @@
 		(path "/e34cd8f6-a2c6-4400-bb85-88d34b3866a8")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8594,6 +8870,12 @@
 		(path "/87dbbbee-71b4-486d-9913-42360e767caf")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8987,6 +9269,12 @@
 		(path "/e2ef486e-699d-45c7-9e5f-7f8f32e98828")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9252,6 +9540,12 @@
 		(path "/857d9134-ed37-4705-9ecf-5561f792bc4e")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9562,6 +9856,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/d00019a3-2fa4-4601-a1e8-e0f51e991d69")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9732,6 +10032,12 @@
 		(path "/b60b3692-1655-4ff7-9714-74a89a1c9ad2")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9901,6 +10207,12 @@
 		(path "/a5c69e92-a751-40cf-a13d-00b2fdb3709b")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "1" "5" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10275,6 +10587,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/773d0cd4-21e4-4406-b2b2-cf401595b944")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10445,6 +10763,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/d4c4f064-9edf-476c-b46f-b6fac6d000c3")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10615,6 +10939,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/580d5753-8d67-49d5-bd4e-94ca7f969f26")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10785,6 +11115,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/03608e27-0e96-40d6-aeef-9c00188bfb52")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10955,6 +11291,12 @@
 		(path "/944471bf-5fa5-4174-9ddb-e72dc4f43f7b")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11125,6 +11467,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/d00019a3-2fa4-4601-a1e8-e0f51e991d69")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11295,6 +11643,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/219b7da4-4c13-4eb1-978c-7c8571bd75eb")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11464,6 +11818,12 @@
 		(path "/49c960b5-8e9f-409c-a120-d839a35b9b6f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "2" "4" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11781,6 +12141,12 @@
 		(path "/10e70368-dd71-4035-a60c-83c411a1bbcb")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11951,6 +12317,12 @@
 		(path "/4201a8dd-4e39-40e1-86e6-506b2966ed20")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12120,6 +12492,12 @@
 		(path "/f62d4260-9088-4b39-943f-3b69ef256d4f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "6" "5" "2" "3" "7" "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12514,6 +12892,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/03608e27-0e96-40d6-aeef-9c00188bfb52")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12684,6 +13068,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/1a633d8f-6a90-402c-ab16-32d3735164af")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12854,6 +13244,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/412e710b-159d-4522-95ef-433c77a7badc")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13010,6 +13406,14 @@
 		(path "/8d7bdfd8-bf76-4cfe-bac3-d5409c1d2c31")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "A1B12" "A4B9" "A5" "A6" "A7" "A8" "EP" "B1A12" "B5" "B6" "B7"
+					"B8" "B4A9"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13557,6 +13961,14 @@
 		(path "/14d8fa31-4540-4283-8521-fa72e45fc335")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "A1B12" "A4B9" "A5" "A6" "A7" "A8" "EP" "B1A12" "B5" "B6" "B7"
+					"B8" "B4A9"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14117,6 +14529,12 @@
 		(path "/e453ffad-e646-489b-b1f3-b7f6af1912e7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14287,6 +14705,12 @@
 		(path "/d0f21633-6970-4c5f-be9c-56a41172f663")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14457,6 +14881,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/1a633d8f-6a90-402c-ab16-32d3735164af")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14627,6 +15057,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/580d5753-8d67-49d5-bd4e-94ca7f969f26")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14797,6 +15233,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/1a633d8f-6a90-402c-ab16-32d3735164af")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14967,6 +15409,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/773d0cd4-21e4-4406-b2b2-cf401595b944")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15128,6 +15576,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/36247bc8-d353-4dff-96c5-d6e7f4224399")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "4" "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15633,6 +16087,12 @@
 		(path "/4ebfef66-21dc-4d3d-a706-3eb3b669f98b")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15961,6 +16421,8 @@
 			(remove_unused_layers no)
 			(roundrect_rratio 0.096154)
 			(net "/ROTIN_GND")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "dd31bea2-dc39-4a4a-8c42-b0b128f65707")
 		)
 		(pad "2" thru_hole circle
@@ -15970,6 +16432,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J7-Pin_2-Pad2)")
+			(pinfunction "Pin_2_2")
+			(pintype "passive+no_connect")
 			(uuid "9270103c-ad35-4e03-b491-71f6724a6ef4")
 		)
 		(pad "3" thru_hole circle
@@ -15979,6 +16443,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/ROTIN_DAT")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "7dcc867c-8da9-4a11-8a38-be9a3ed9ab8f")
 		)
 		(pad "4" thru_hole circle
@@ -15988,6 +16454,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/ROTIN_PWR")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "9bed03f7-b1c0-4d1f-a6f3-c66ca25b7716")
 		)
 		(embedded_fonts no)
@@ -16087,6 +16555,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/d4c4f064-9edf-476c-b46f-b6fac6d000c3")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16257,6 +16731,12 @@
 		(path "/58c76210-55a7-4c11-8884-87fd0c58989f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16427,6 +16907,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/580d5753-8d67-49d5-bd4e-94ca7f969f26")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16597,6 +17083,12 @@
 		(path "/ad694b85-4098-4c50-a0fa-d2dda3450103")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16767,6 +17259,12 @@
 		(path "/e64c2ffb-c079-469c-aec9-dd33ce208a3f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16937,6 +17435,12 @@
 		(path "/ce57fafe-8964-49b9-8c1a-1a90ad11c66a")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17107,6 +17611,12 @@
 		(path "/6c40cdd4-6a6c-4075-92d1-9a3425cbe4ef")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17277,6 +17787,12 @@
 		(path "/8021632a-fced-4ed3-9593-cc92002eb5d3")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17438,6 +17954,12 @@
 		(path "/973a9683-a1ab-44cc-a596-3a3b5ad5077b")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17734,6 +18256,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/d00019a3-2fa4-4601-a1e8-e0f51e991d69")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17895,6 +18423,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/36247bc8-d353-4dff-96c5-d6e7f4224399")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "4" "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18426,6 +18960,12 @@
 		(path "/331c462c-e472-486a-84f7-6181024aa3e7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18972,6 +19512,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/23b0e016-5e7f-48af-b703-596c76e32000")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19142,6 +19688,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/219b7da4-4c13-4eb1-978c-7c8571bd75eb")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19299,6 +19851,12 @@
 		(path "/dd68f55a-3d0d-4da3-85f3-ea212e33f9c8")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19547,6 +20105,12 @@
 		(path "/38701b62-3067-494e-bd5f-a066d76b6d98")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19716,6 +20280,12 @@
 		(path "/3d6073b2-585d-40a8-9225-f49f8a9cc63a")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19888,6 +20458,12 @@
 		(path "/9c02cb8f-2b8f-4d46-90a2-856d142d2faf")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20058,6 +20634,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/1a633d8f-6a90-402c-ab16-32d3735164af")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20214,6 +20796,12 @@
 		(path "/1e4277b8-fb79-4a7d-9acb-c88462c9296e")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20384,6 +20972,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/ebbac456-7d52-4243-94a6-568c50fcebc7")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20554,6 +21148,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/8e71f8bf-b7cb-44ef-aa16-a40a168693b2")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20724,6 +21324,12 @@
 		(path "/4d4cc52d-a2c6-4515-a83e-fcd02b8620df")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20894,6 +21500,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/8e71f8bf-b7cb-44ef-aa16-a40a168693b2")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21064,6 +21676,12 @@
 		(path "/a17351df-7e66-4c2e-bda8-e488cbfdacb3")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21225,6 +21843,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/36247bc8-d353-4dff-96c5-d6e7f4224399")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "4" "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21744,6 +22368,12 @@
 		(path "/d4c49897-d577-48a8-8f12-3c561beb472a")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21913,6 +22543,12 @@
 		(path "/24c822b5-962b-49f6-9aa3-0a35b0cc274f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22125,6 +22761,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/36247bc8-d353-4dff-96c5-d6e7f4224399")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "4" "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22644,6 +23286,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/054d9c4e-5017-4838-8c81-94597a257d67")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22813,6 +23461,20 @@
 		(path "/c23f65fb-bf15-4fd8-b577-2da54a6aa292")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23205,6 +23867,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/ebbac456-7d52-4243-94a6-568c50fcebc7")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23375,6 +24043,12 @@
 		(path "/27bf4e88-b9ca-492b-94c1-6b17f9393bea")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23545,6 +24219,12 @@
 		(path "/2489d2d9-5e43-4c50-ac43-5b7ecd1780a8")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23715,6 +24395,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/219b7da4-4c13-4eb1-978c-7c8571bd75eb")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23885,6 +24571,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/412e710b-159d-4522-95ef-433c77a7badc")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24055,6 +24747,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/8e71f8bf-b7cb-44ef-aa16-a40a168693b2")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24224,6 +24922,12 @@
 		(path "/bbaba70d-3a40-4312-b6ea-888ed188e5df")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24497,6 +25201,12 @@
 		(path "/14f2a10c-4104-41b0-b8ef-f00ed59a4d1f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24878,6 +25588,16 @@
 		(path "/84d54a0d-9d81-451d-ba8d-c2c238c5b53e")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "26" "47" "46" "56" "53" "55" "54" "51" "52" "20" "21" "24" "25"
+					"19" "45" "50" "23" "57" "22" "33" "42" "49" "10" "1" "48" "43" "44"
+					"2" "3" "4" "5" "6" "7" "8" "9" "11" "12" "13" "14" "15" "16" "17" "18"
+					"27" "28" "29" "30" "31" "32" "34" "35" "36" "37" "38" "39" "40" "41"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25094,7 +25814,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/DBG_TX")
+			(net "/VFD_RUN")
 			(pinfunction "GPIO0_2")
 			(pintype "bidirectional")
 			(uuid "26c65361-9de6-4c7a-bdf5-7949d0b82f3e")
@@ -25104,7 +25824,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/DBG_RX")
+			(net "/VFD_STAT")
 			(pinfunction "GPIO1_3")
 			(pintype "bidirectional")
 			(uuid "b9efcc2a-dd6e-424e-afad-663ecd36c36b")
@@ -25114,7 +25834,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "ROT1")
+			(net "/VFD_PWM")
 			(pinfunction "GPIO2_4")
 			(pintype "bidirectional")
 			(uuid "f820bd6a-fd3c-44c6-b922-2a82b487134d")
@@ -25124,7 +25844,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VFD_PWM")
+			(net "ROT1")
 			(pinfunction "GPIO3_5")
 			(pintype "bidirectional")
 			(uuid "83484c67-5515-4bdd-abdd-6193003bab42")
@@ -25134,7 +25854,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VFD_RUN")
+			(net "/DBG_TX")
 			(pinfunction "GPIO4_6")
 			(pintype "bidirectional")
 			(uuid "6dac1a8d-016f-4117-9178-e90445868eb0")
@@ -25144,7 +25864,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VFD_STAT")
+			(net "/DBG_RX")
 			(pinfunction "GPIO5_7")
 			(pintype "bidirectional")
 			(uuid "ae69a300-d271-4cfb-a780-a1cd883d7f5f")
@@ -25244,7 +25964,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_CS")
+			(net "ENC_BTN")
 			(pinfunction "GPIO14_17")
 			(pintype "bidirectional")
 			(uuid "61330fe3-df47-4f32-9ed5-dd9dc1c3417f")
@@ -25254,7 +25974,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_RST")
+			(net "ENC_2")
 			(pinfunction "GPIO15_18")
 			(pintype "bidirectional")
 			(uuid "590e117a-af33-4931-8960-e78fc039f108")
@@ -25344,7 +26064,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_DC")
+			(net "ENC_1")
 			(pinfunction "GPIO16_27")
 			(pintype "bidirectional")
 			(uuid "37b55d4e-257f-46ef-ba75-53dddc2ad71d")
@@ -25354,7 +26074,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_LED")
+			(net "BTN1")
 			(pinfunction "GPIO17_28")
 			(pintype "bidirectional")
 			(uuid "10210c54-283f-4d7f-94e4-588589e65dac")
@@ -25364,7 +26084,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_SCK")
+			(net "BTN2")
 			(pinfunction "GPIO18_29")
 			(pintype "bidirectional")
 			(uuid "dc2462e1-dd38-4720-867f-2538836c30ec")
@@ -25374,7 +26094,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_MOSI")
+			(net "DISPL_CS")
 			(pinfunction "GPIO19_30")
 			(pintype "bidirectional")
 			(uuid "f874aec7-8752-47c6-8291-b95e311ac2e8")
@@ -25384,7 +26104,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_MISO")
+			(net "DISPL_RST")
 			(pinfunction "GPIO20_31")
 			(pintype "bidirectional")
 			(uuid "c5c9a98c-b541-4ce8-bdd0-fbc8a0e4a01d")
@@ -25394,7 +26114,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_T_CS")
+			(net "DISPL_DC")
 			(pinfunction "GPIO21_32")
 			(pintype "bidirectional")
 			(uuid "f8d87682-19bb-4324-9432-ca15590083ff")
@@ -25414,7 +26134,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "DISPL_T_IRQ")
+			(net "DISPL_LED")
 			(pinfunction "GPIO22_34")
 			(pintype "bidirectional")
 			(uuid "30eb6677-003f-461d-84ac-f84109938889")
@@ -25424,7 +26144,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "ENC_BTN")
+			(net "DISPL_T_CS")
 			(pinfunction "GPIO23_35")
 			(pintype "bidirectional")
 			(uuid "dccd4f32-86a4-4d56-8da6-ac47e455066b")
@@ -25454,7 +26174,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "ENC_1")
+			(net "DISPL_SCK")
 			(pinfunction "GPIO26_ADC0_38")
 			(pintype "bidirectional")
 			(uuid "6d57b73e-c313-4a54-a5c6-83572eac6222")
@@ -25464,7 +26184,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "ENC_2")
+			(net "DISPL_MOSI")
 			(pinfunction "GPIO27_ADC1_39")
 			(pintype "bidirectional")
 			(uuid "4632ce0e-0c34-418c-a78f-4a917ed6cb7f")
@@ -25474,7 +26194,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "BTN2")
+			(net "DISPL_MISO")
 			(pinfunction "GPIO28_ADC2_40")
 			(pintype "bidirectional")
 			(uuid "3b55780b-b1ac-406e-89a0-49625093e888")
@@ -25484,7 +26204,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "BTN1")
+			(net "DISPL_T_IRQ")
 			(pinfunction "GPIO29_ADC3_41")
 			(pintype "bidirectional")
 			(uuid "b36b1457-ef33-4c8c-941a-62689f193776")
@@ -25845,6 +26565,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/8e71f8bf-b7cb-44ef-aa16-a40a168693b2")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26015,6 +26741,12 @@
 		(path "/b28c676a-9b4a-4b54-ba4c-b7465689a82c")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26184,6 +26916,12 @@
 		(path "/089af7d1-34de-47ea-b4fb-7d6e8bb5382c")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26354,6 +27092,12 @@
 		(path "/8a646f79-bcdb-4bc1-93fe-89d9fbf29ff9")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26524,6 +27268,12 @@
 		(path "/93a8d068-302b-4e9b-a992-e8997aa29498")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26694,6 +27444,12 @@
 		(path "/44fc76d2-5b7f-4d6b-ba69-652b9058a82f")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26864,6 +27620,12 @@
 		(path "/b9ed6563-0c7b-4dd7-8059-98d0365de92b")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27034,6 +27796,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/219b7da4-4c13-4eb1-978c-7c8571bd75eb")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27203,6 +27971,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/3c37464a-9b6a-414f-84d6-e896aa47fab8")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "1" "5" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27577,6 +28351,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/b2f483bd-a60f-4419-8f01-2cb5b7ab05ba")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27747,6 +28527,12 @@
 		(path "/254bd2bd-6e39-4366-9343-1a78d684344d")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27917,6 +28703,12 @@
 		(path "/96e451f5-f758-41f0-a2d2-1b15456fec74")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28086,6 +28878,12 @@
 		(path "/56fb352d-ef4f-40c0-8d52-98cb9d945f40")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28418,6 +29216,12 @@
 		(path "/b2205b40-8413-450a-8ce1-49160f40990e")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28693,6 +29497,12 @@
 		(path "/99a6f838-8331-4a24-865f-90d6859dcd34")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28863,6 +29673,12 @@
 		(path "/1f205bce-8d8e-4dc2-9ccd-5ad4467659f7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29033,6 +29849,12 @@
 		(path "/42a068e0-1604-4118-820d-90d9ed5da532")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29202,6 +30024,12 @@
 		(path "/819f16e4-2b8b-4e38-a1ec-6f115f469b77")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29596,6 +30424,12 @@
 		(path "/f310e712-6f66-4afb-905c-002dce589092")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29766,6 +30600,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/412e710b-159d-4522-95ef-433c77a7badc")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29927,6 +30767,12 @@
 		(path "/1ec80a2a-bc3d-41c3-bd20-049d9958a2bc")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30237,6 +31083,12 @@
 		(path "/a227ee4f-2930-48c6-9e5f-5cc68c5c1cee")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30407,6 +31259,12 @@
 		(path "/31fdaa21-51fd-43ef-a488-75a3484a0345")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30577,6 +31435,12 @@
 		(path "/43513fcd-5408-42c2-b985-181040003acb")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30746,6 +31610,12 @@
 		(path "/e2e3e184-e43b-4735-83d2-67ee2400dff7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31140,6 +32010,12 @@
 		(path "/82ba0af4-baaf-43cd-8a4e-e2afcaaa586e")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31310,6 +32186,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/d4c4f064-9edf-476c-b46f-b6fac6d000c3")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31480,6 +32362,12 @@
 		(path "/00ab2985-f819-497a-8f75-d23a1ed8c255")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31650,6 +32538,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/03608e27-0e96-40d6-aeef-9c00188bfb52")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31820,6 +32714,12 @@
 		(path "/ae2c585b-0ff0-4a8b-8161-371b591efdef")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31972,6 +32872,12 @@
 		(path "/a3bfa2da-81d3-4446-8c6a-f85ed5f6e1c7")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -32102,6 +33008,12 @@
 		(path "/a4cb66ac-a6c7-49ec-964c-53e67a253ca4")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32272,6 +33184,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/d00019a3-2fa4-4601-a1e8-e0f51e991d69")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32442,6 +33360,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/054d9c4e-5017-4838-8c81-94597a257d67")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32612,6 +33536,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/ebbac456-7d52-4243-94a6-568c50fcebc7")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32782,6 +33712,12 @@
 		(path "/4316dce5-4234-474d-a1db-155c613c4d37")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32952,6 +33888,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/054d9c4e-5017-4838-8c81-94597a257d67")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33122,6 +34064,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/b2f483bd-a60f-4419-8f01-2cb5b7ab05ba")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33292,6 +34240,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/23b0e016-5e7f-48af-b703-596c76e32000")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33462,6 +34416,12 @@
 		(path "/0589760f-35b4-499c-b5f3-91c2997dc8b8")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33618,6 +34578,12 @@
 		(path "/20aaec55-f3b8-4c85-ae57-ac6220a62205")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34011,6 +34977,12 @@
 		(path "/2abb694f-e165-4d3b-8e84-36e41872eea4")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34285,6 +35257,12 @@
 		(path "/86cbb5e6-c3a6-4ddb-b368-7f3676650ff5")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34455,6 +35433,12 @@
 		(path "/f9246763-3df3-494c-945c-f31c9792ff45")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34625,6 +35609,12 @@
 		(path "/397dbe45-0bd9-4590-8326-de66c82cf574")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34795,6 +35785,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/d4c4f064-9edf-476c-b46f-b6fac6d000c3")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34965,6 +35961,12 @@
 		(path "/e3a439c0-83c0-4d4c-95cf-6ca769dc201c")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35135,6 +36137,12 @@
 		(path "/00000000-0000-0000-0000-000060265f6d/23b0e016-5e7f-48af-b703-596c76e32000")
 		(sheetname "/Calipers2/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35305,6 +36313,12 @@
 		(path "/00000000-0000-0000-0000-000060265c89/580d5753-8d67-49d5-bd4e-94ca7f969f26")
 		(sheetname "/Calipers1/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35475,6 +36489,12 @@
 		(path "/d40bc790-7e2a-4a0e-bbc7-eea584744330")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35645,6 +36665,12 @@
 		(path "/a1f1e340-87e0-493f-addb-295e42b4b5c1")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35815,6 +36841,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/ebbac456-7d52-4243-94a6-568c50fcebc7")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35985,6 +37017,12 @@
 		(path "/00000000-0000-0000-0000-00006026601c/054d9c4e-5017-4838-8c81-94597a257d67")
 		(sheetname "/Calipers4/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36155,6 +37193,12 @@
 		(path "/00000000-0000-0000-0000-000060265fc9/03608e27-0e96-40d6-aeef-9c00188bfb52")
 		(sheetname "/Calipers3/")
 		(sheetfile "calipers_in.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36325,6 +37369,12 @@
 		(path "/1a44d3fc-3942-43a8-a481-11859a68cd80")
 		(sheetname "/")
 		(sheetfile "lathecontrol_v3.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
