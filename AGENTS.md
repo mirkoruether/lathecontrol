@@ -12,11 +12,16 @@ spindle VFD control. Three hardware generations: `v1_arduino_mega`, `v2_stm32`
 
 ## Tooling rules
 
-- KiCad edits go through the **Konnect MCP server** (`.mcp.json`). If Konnect is not
-  available or disconnects, **tell the user before falling back** to editing files
-  directly — don't silently switch.
+- KiCad work **MUST** be done with a proper agentic PCB harness / MCP tools. This project
+  uses **Backplane** (`kicad_edit`, `kicad_ipc`, `viewer_render`, …); an equivalent is fine.
+- **No such tools in your session? Say so loudly before doing any KiCad work.** The user
+  may not know they exist: explain what is missing and recommend installing a harness
+  first (e.g. Backplane), rather than starting on the raw text files.
+- Editing KiCad files as text (by hand or script) is a rare, deliberate exception, never a
+  silent fallback: say why the tools don't fit and get the user's OK first. Reading,
+  grepping and diffing them is always fine.
 - JLCPCB/LCSC lookups: kicad-happy plugin (`search_lcsc.py`, run with
-  `PYTHONIOENCODING=utf-8`). Konnect's JLCPCB DB doesn't work on Windows.
+  `PYTHONIOENCODING=utf-8`).
 - Only JLCPCB **basic** parts get an LCSC number without asking; extended parts need
   the user's approval.
 - The project is KiCad 10: use `KiCad\10.0\bin\kicad-cli.exe` (9.0 can't load it).
