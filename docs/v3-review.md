@@ -34,7 +34,6 @@ ERC: 5 errors, all power inputs without a power flag.
 | 4 | I2C header supplies 5 V, but the RP2040 pins are not 5 V tolerant | supply 3V3, or allow only 3.3 V modules |
 | 5 | 1k / 220p barely filters motor noise | consider 1-10 nF after measuring the caliper clock on v1 |
 | 6 | USB-A caliper sockets invite USB devices | silkscreen "CALIPER, NOT USB" |
-| 7 | J4, J5 and J8 are upright headers inside the display outline, so a plug may hit the display | measure the gap under the display, or use them only with the display removed |
 
 ## Assembly and reuse
 
@@ -47,7 +46,8 @@ and routing around the RP2040 are copied from it.
   2026-12-24. The VFD parts have not been checked yet. Q3 has no stock number; it
   is the same MMBT3904 as Q2 (C20526), or goes away with fix 1.
 - The through-hole headers and the four USB-A sockets are cheapest to solder by
-  hand. J1-J3 and J7 have no stock numbers yet. The USB-A sockets are C456018, an
+  hand. J1-J3 have no stock numbers yet. J7 would be C192779, an extended part
+  that still needs approval. The USB-A sockets are C456018, an
   extended part at the fab (approved).
 
 ## VFD: speed and start/stop
@@ -76,8 +76,8 @@ the terminals give 15 or 24 V and 5 or 10 V, and COM against protective earth.
 
 ## Next steps
 
-**On hold (2026-12-25):** routing starts only after the customer's feedback on
-board layout and connectors. Connector types and positions may still change.
+The customer's feedback on layout and connectors (2026-12-25) is in the board.
+Routing starts once the new layout is confirmed.
 
 1. Test speed and start/stop on the real VFD (see above). Verify the spindle
    sensor type and its supply.
