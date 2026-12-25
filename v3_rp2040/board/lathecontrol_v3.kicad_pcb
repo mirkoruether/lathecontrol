@@ -36812,6 +36812,76 @@
 		(layer "Edge.Cuts")
 		(uuid "696b008d-2801-4b90-a4c7-8efe5031fdc8")
 	)
+	(gr_text "USB POWER"
+		(at 97.5 74.9 0)
+		(layer "F.SilkS")
+		(uuid "f36a1a3f-ede0-4000-841f-6343d8556113")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "USB PROG"
+		(at 97.5 86.6 0)
+		(layer "F.SilkS")
+		(uuid "90060636-eb81-4ecb-9b47-9948ed442292")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "ROT IN"
+		(at 125.5 140.4 0)
+		(layer "F.SilkS")
+		(uuid "fd9784c6-4fb7-4849-90ce-ba7e49b06c7b")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "CAL 1"
+		(at 155 133.2 0)
+		(layer "F.SilkS")
+		(uuid "dce59ae7-104a-49e8-95d3-6a68358a379e")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "CAL 2"
+		(at 177.5 133.2 0)
+		(layer "F.SilkS")
+		(uuid "d6606214-af80-43af-98b3-65c627317cf9")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "CAL 3"
+		(at 200 133.2 0)
+		(layer "F.SilkS")
+		(uuid "952f9597-d8d6-402b-b31b-ea74f6cd476c")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "CAL 4"
+		(at 222.5 133.2 0)
+		(layer "F.SilkS")
+		(uuid "db575283-8b49-4ac7-be06-b12f99df5d76")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
 	(gr_text "MAINS POTENTIAL - VFD"
 		(at 98 121.9 0)
 		(layer "F.SilkS")
