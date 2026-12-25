@@ -17610,7 +17610,7 @@
 		(uuid "1aeb850b-bf4a-4b4a-a032-2beb653c7d99")
 	)
 	(label "VFD_RUN"
-		(at 118.11 76.2 0)
+		(at 118.11 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17840,7 +17840,7 @@
 		(uuid "7eaebf98-29c2-4f61-bf68-261d56b3cbaa")
 	)
 	(label "VFD_STAT"
-		(at 118.11 78.74 0)
+		(at 118.11 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17850,7 +17850,7 @@
 		(uuid "828a52f5-736b-4d0f-967b-e18d769593b0")
 	)
 	(label "DBG_RX"
-		(at 118.11 68.58 0)
+		(at 118.11 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17970,7 +17970,7 @@
 		(uuid "ad8f21ff-53a7-4176-a5d0-cd34a36d828a")
 	)
 	(label "VFD_PWM"
-		(at 118.11 73.66 0)
+		(at 118.11 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18080,7 +18080,7 @@
 		(uuid "d8da57ba-3c0a-4d29-988c-9983ce671ca9")
 	)
 	(label "DBG_TX"
-		(at 118.11 66.04 0)
+		(at 118.11 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18191,7 +18191,7 @@
 	)
 	(global_label "DISPL_LED"
 		(shape passive)
-		(at 118.11 109.22 0)
+		(at 118.11 121.92 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18284,7 +18284,7 @@
 	)
 	(global_label "DISPL_DC"
 		(shape passive)
-		(at 118.11 106.68 0)
+		(at 118.11 119.38 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18377,7 +18377,7 @@
 	)
 	(global_label "ROT1"
 		(shape passive)
-		(at 118.11 71.12 0)
+		(at 118.11 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18590,7 +18590,7 @@
 	)
 	(global_label "BTN2"
 		(shape passive)
-		(at 118.11 139.7 0)
+		(at 118.11 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18637,7 +18637,7 @@
 	)
 	(global_label "DISPL_CS"
 		(shape passive)
-		(at 118.11 101.6 0)
+		(at 118.11 114.3 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18753,7 +18753,7 @@
 	)
 	(global_label "DISPL_T_CS"
 		(shape passive)
-		(at 118.11 119.38 0)
+		(at 118.11 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18824,7 +18824,7 @@
 	)
 	(global_label "BTN1"
 		(shape passive)
-		(at 118.11 142.24 0)
+		(at 118.11 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18848,7 +18848,7 @@
 	)
 	(global_label "ENC_BTN"
 		(shape passive)
-		(at 118.11 124.46 0)
+		(at 118.11 101.6 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18966,7 +18966,7 @@
 	)
 	(global_label "DISPL_RST"
 		(shape passive)
-		(at 118.11 104.14 0)
+		(at 118.11 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19014,7 +19014,7 @@
 	)
 	(global_label "DISPL_MISO"
 		(shape passive)
-		(at 118.11 116.84 0)
+		(at 118.11 139.7 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19061,7 +19061,7 @@
 	)
 	(global_label "DISPL_SCK"
 		(shape passive)
-		(at 118.11 111.76 0)
+		(at 118.11 134.62 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19085,7 +19085,7 @@
 	)
 	(global_label "ENC_1"
 		(shape passive)
-		(at 118.11 134.62 0)
+		(at 118.11 106.68 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19178,7 +19178,7 @@
 	)
 	(global_label "ENC_2"
 		(shape passive)
-		(at 118.11 137.16 0)
+		(at 118.11 104.14 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19249,7 +19249,7 @@
 	)
 	(global_label "DISPL_MOSI"
 		(shape passive)
-		(at 118.11 114.3 0)
+		(at 118.11 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19320,7 +19320,7 @@
 	)
 	(global_label "DISPL_T_IRQ"
 		(shape passive)
-		(at 118.11 121.92 0)
+		(at 118.11 142.24 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -20173,7 +20173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
+		(property "Footprint" "MountingHole:MountingHole_3mm"
 			(at 223.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -20248,7 +20248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3mm"
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
 			(at 228.6 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -20548,7 +20548,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3mm"
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
 			(at 248.92 27.94 0)
 			(hide yes)
 			(show_name no)
