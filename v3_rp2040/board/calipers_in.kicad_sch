@@ -4271,7 +4271,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:USB_A")
 		(lib_id "Connector:USB_A")
 		(at 71.12 92.71 0)
 		(unit 1)
@@ -4309,6 +4308,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 74.93 93.98 0)
@@ -4337,6 +4341,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a720e6c0-0b11-4a7b-ab39-ef0f1c7e9d37")
@@ -4357,6 +4366,18 @@
 			(project "lathecontrol_v3"
 				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265c89"
 					(reference "J9")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265f6d"
+					(reference "J10")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-000060265fc9"
+					(reference "J11")
+					(unit 1)
+				)
+				(path "/7233cb6b-d8fd-4fcd-9b4f-8b0ed19b1b12/00000000-0000-0000-0000-00006026601c"
+					(reference "J12")
 					(unit 1)
 				)
 			)

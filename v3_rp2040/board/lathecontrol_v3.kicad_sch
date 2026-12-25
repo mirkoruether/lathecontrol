@@ -17711,6 +17711,7 @@
 	(global_label "DISPL_MISO"
 		(shape passive)
 		(at 236.22 88.9 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17719,13 +17720,15 @@
 		)
 		(uuid "47d8c2f8-d101-49e8-8db9-71038c74b411")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 236.22 101.2247 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -18439,6 +18442,7 @@
 	(global_label "DISPL_SDO"
 		(shape passive)
 		(at 236.22 83.82 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18447,13 +18451,15 @@
 		)
 		(uuid "c6946485-2795-4ec9-86ec-205896866721")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 236.22 72.2815 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -20275,6 +20281,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 236.22 86.36 0)
@@ -20303,6 +20314,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9ca00aee-5dd5-410a-abb8-658bdae2d276")
