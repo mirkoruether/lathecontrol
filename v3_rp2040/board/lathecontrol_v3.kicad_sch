@@ -13810,18 +13810,6 @@
 		(uuid "3c10b113-594c-41b8-9ae6-69782e525770")
 	)
 	(rectangle
-		(start 210.82 118.11)
-		(end 270.51 156.21)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4630b0f7-61a5-4b7c-8fd1-2f690fb30774")
-	)
-	(rectangle
 		(start 140.97 118.11)
 		(end 208.28 156.21)
 		(stroke
