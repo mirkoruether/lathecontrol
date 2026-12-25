@@ -1,0 +1,11 @@
+(version 2)
+
+(rule "vfd_isolation"
+	(condition "A.NetClass == 'VFD_ISO' && B.NetClass != 'VFD_ISO'")
+	(constraint clearance (min 6.5mm))
+)
+
+(rule "usb_row_courtyard"
+	(condition "A.memberOfFootprint('J9') && B.memberOfFootprint('J10') || A.memberOfFootprint('J10') && B.memberOfFootprint('J11') || A.memberOfFootprint('J11') && B.memberOfFootprint('J12')")
+	(constraint courtyard_clearance (min -1mm))
+)
